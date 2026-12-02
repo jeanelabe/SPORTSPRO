@@ -1,99 +1,12 @@
-<!DOCTYPE html>
-<html>
-<link rel="stylesheet" type="text/css" href="animate.css">
-<style>
-	body{
-		font-family: Arial;
-	}
-	input[type=text],
-	input[type=password],
-	input[type=email]
-	
-
-	{
-		width: 20%;
-		padding: 10px;
-		margin: 5px 0 22px 0;
-		display: inline-block;
-		background: #f1f1f1
-
-	}
-	input[type=text]:focus,
-	input[type=email]:focus,
-	input[type=radio]:focus,
-	input[type=password]:focus{
-		background-color: #ddd;
-		outline: none;
-	}
-	hr{
-		border: 1px solid #f1f1f1;
-		margin-bottom: 25px;
-
-	}
-
-		button{
-	background-color: #4CAF50;
-	color: white;
-	padding: 14px 20px;
-	margin:8px 0;
-	width: 100%;
-	opacity: 0.9;
-}
-button:hover{
-	opacity: 1;
-}
-.cancelbtn{
-	padding: 14px 20px;
-	background-color: #f44336;
-}
-.cancelbtn, .signupbtn{
-	float: left;
-	width: 50%;
-}
-.container{
-	padding: 16px;
-}
-.clrfix::after{
-	content: "";
-	clear: both;
-	display: table;
-}
-@media screen and (max-width: 300px){
-	.cancelbtn, .signupbtn{
-		width: 100%;
-	}
-}
-	
-</style>
-<head>
-	<title> register</title>
-	<link rel="stylesheet" type="text/css" href="style1.css">
-</head>
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Register with Sports Professor."><title>Register — SPORTSPRO</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
 <body>
-	<form>
-		first name: <input type="text"name="firstname"><br>
-		last name: <input type="text"name="lastname"><br>
-	
-		email: <input type="email"name="email"required><br>
-		password: <input type="password"name="password" min="6"><br>
-		birthday: <input type="date"name="birthday"><br>
-		gender:<br>
-		 <input type="radio"name="gender"value="male">male<br>
-		 <input type="radio"name="gender"value="female">female<br>
-
-		tips you need: <br>
-		<select name="tips you need" multiple>
-			<option value="double"name="double">double</option>
-			<option value="accumulator"name="accumulator">accas</option>
-			<option value="single"name="single">single</option><br>
-			<input type="checkbox"checked="checked"name="remember"style="margin-bottom:15px">Remember me<br>
-			<p>by creating an accont you agree to our<a href="#"style="color:dodgerblue ">Terms$privacy</a></p>
-			<div class="clearfix">
-				<button type="button"class="cancelbtn">cancel</button>
-				<button type="submit"class="signupbtn">REGISTER</button>
-			</div>
-		
-			
-	</form>
-</body>
-</html>
+  <header class="site-header"><div class="nav-wrap"><a class="brand" href="index.html" aria-label="Sports Professor home"><span class="brand-mark" aria-hidden="true">SP</span><span>SPORTSPRO<small>The Sports Professor</small></span></a><nav aria-label="Main navigation"><ul class="site-nav"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="fixtures.html">Fixtures &amp; Results</a></li><li><a href="login.html">Login</a></li><li><a class="nav-cta" href="register.html" aria-current="page">Sign up</a></li></ul></nav></div></header>
+  <main><section class="page-intro"><p class="eyebrow">Join the community</p><h1>Create your account</h1><p class="lead">Tell us a little about yourself and the tips you want to follow.</p></section>
+    <section class="content-panel" style="max-width:760px;margin-left:auto;margin-right:auto"><form class="form-stack" data-demo-form><div class="field"><label for="first-name">First name</label><input id="first-name" name="firstname" type="text" autocomplete="given-name" required></div><div class="field"><label for="last-name">Last name</label><input id="last-name" name="lastname" type="text" autocomplete="family-name" required></div><div class="field"><label for="register-email">Email</label><input id="register-email" name="email" type="email" autocomplete="email" required></div><div class="field"><label for="register-password">Password</label><input id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" required></div><div class="field"><label for="birthday">Birthday</label><input id="birthday" name="birthday" type="date"></div>
+      <fieldset><legend>Gender</legend><div class="choice-row"><label class="choice"><input type="radio" name="gender" value="male"> Male</label><label class="choice"><input type="radio" name="gender" value="female"> Female</label></div></fieldset>
+      <div class="field"><label for="tips">Tips you need</label><select id="tips" name="tips" multiple size="3"><option value="double">Double</option><option value="accumulator">Accas</option><option value="single">Single</option></select><small>Use Ctrl (Windows) or Command (Mac) to select more than one.</small></div>
+      <label class="choice"><input type="checkbox" name="remember" checked> Remember me</label><p>By creating an account you agree to our <a href="#terms">Terms &amp; Privacy</a>.</p><p id="terms">This static demo does not collect or transmit registration details.</p><p class="form-note" aria-live="polite"></p><div class="form-actions"><a class="button button-secondary" href="index.html">Cancel</a><button class="button" type="submit">Register</button></div>
+    </form></section></main><footer class="site-footer"><p>SPORTSPRO · The Sports Professor</p></footer>
+</body></html>

@@ -1,19 +1,2 @@
-h2{
-	color: green;
-
-}
-.boxmodel{
-	border:6px solid green;
-}
-border:
-button{
-	background-color: #4CAF50;
-	color: white;
-	padding: 14px 20px;
-	margin:8px;
-	width: 100%;
-	opacity: 0.9;
-}
-button:hover{
-	opacity: 1;
-}
+/* Legacy stylesheet path retained for compatibility with existing links. */
+@import url("style.css");
