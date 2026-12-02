@@ -43,7 +43,7 @@ p { color: var(--muted); }
 .button:hover { transform: translateY(-2px); background: var(--green-dark); color: #fff; }
 .button-secondary { border-color: var(--line); background: var(--surface); color: var(--ink); }
 .button-secondary:hover { background: var(--paper); color: var(--ink); }
-.hero { position: relative; display: grid; min-height: 470px; align-items: center; overflow: hidden; margin: 34px 0 68px; padding: clamp(32px, 6vw, 76px); border-radius: 30px; background: linear-gradient(100deg, rgba(8, 36, 25, .91), rgba(8, 36, 25, .55) 55%, rgba(8, 36, 25, .14)), url("back.JPG") center 42% / cover; box-shadow: var(--shadow); }
+.hero { position: relative; display: grid; min-height: 470px; align-items: center; overflow: hidden; margin: 34px 0 68px; padding: clamp(32px, 6vw, 76px); border-radius: 30px; background: linear-gradient(100deg, rgba(8, 36, 25, .89), rgba(8, 36, 25, .52) 55%, rgba(8, 36, 25, .18)), url("sports-hero.jpg") center 55% / cover; box-shadow: var(--shadow); }
 .hero-copy { position: relative; z-index: 1; max-width: 690px; }
 .hero h1 { color: #fff; }
 .hero p { max-width: 590px; color: rgba(255,255,255,.82); font-size: 1.15rem; }
@@ -63,6 +63,7 @@ p { color: var(--muted); }
 .table-wrap { margin: 22px 0 72px; overflow-x: auto; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); }
 table { width: 100%; border-collapse: collapse; text-align: left; }
 caption { padding: 20px; background: var(--green-dark); color: #fff; font-size: 1.18rem; font-weight: 800; text-align: left; }
+.data-note { max-width: 780px; margin: -12px 0 18px; font-size: .95rem; }
 th, td { min-width: 100px; padding: 13px 16px; border-bottom: 1px solid var(--line); }
 th { background: color-mix(in srgb, var(--green) 9%, var(--surface)); color: var(--ink); font-size: .82rem; letter-spacing: .06em; text-transform: uppercase; }
 td { color: var(--muted); }
